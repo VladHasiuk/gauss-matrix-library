@@ -7,6 +7,11 @@ if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 
+# Вихідні файли в UTF-8 (кирилиця в рядках): для MSVC потрібен прапорець /utf-8
+if(MSVC)
+  add_compile_options(/utf-8)
+endif()
+
 # Бібліотека: динамічні матриці + метод Гаусса
 add_library(gauss_matrix STATIC src/matrix.cpp src/gauss.cpp)
 target_include_directories(gauss_matrix PUBLIC src)
