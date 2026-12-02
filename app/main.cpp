@@ -5,6 +5,7 @@
 #include <algorithm>
 #include "matrix.h"
 #include "gauss.h"
+#include "windows.h"
 
 using namespace std;
 
@@ -160,7 +161,10 @@ void runBenchmark() {
 }
 
 int main() {
-    int choice;
+     SetConsoleOutputCP(65001);
+  SetConsoleCP(65001);
+
+  int choice;
     do {
         cout << "\n=== Метод Гаусса: визначник та обернена матриця ===\n"
                 "1. Обчислити визначник\n"
