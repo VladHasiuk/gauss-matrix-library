@@ -124,7 +124,7 @@ void runBenchmark() {
 #ifdef NDEBUG
     cout << "Конфігурація: Release\n";
 #else
-    cout << "Конфігурація: Debug (для заміру перемкніть на Release!)\n";
+    cout << "Конфігурація: Debug (для заміру перемкніть на Release)\n";
 #endif
     const int REPEATS = 5;
     int sizes[] = {100, 200, 400, 800};
