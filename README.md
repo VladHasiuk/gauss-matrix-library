@@ -2,8 +2,6 @@
 
 Навчальний проєкт (курсова робота з дисципліни «Програмування»): бібліотека мовою **C++** для обчислення визначника та оберненої матриці методом Гаусса з частковим вибором головного елемента. Матриці розміщуються **динамічно** (`double**`).
 
-> *English:* a small C++ library that computes the determinant and the inverse of a matrix by Gaussian elimination with partial pivoting, using dynamically allocated matrices. Educational project.
-
 ## Можливості
 
 - `determinant(a, n, result)` — визначник матриці порядку `n`;
